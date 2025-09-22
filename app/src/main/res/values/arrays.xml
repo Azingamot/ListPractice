@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="icons">
+        <item>@drawable/google_chrome</item>
+        <item>@drawable/edge</item>
+        <item>@drawable/firefox</item>
+        <item>@drawable/opera</item>
+    </array>
+    <array name="browsers">
+        <item>Google Chrome</item>
+        <item>Microsoft Edge</item>
+        <item>Firefox</item>
+        <item>Opera</item>
+    </array>
+</resources>
